@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jashone — Project Showcase</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain and confident, written for a prospective client who isn't technical.
+   IDEA: an architect's monograph, where each project is a plate of real screens with a short caption.
+   PICTURE: the projects' own screens, real screenshots and a real demo video, large and first.
+   COLOUR and TYPE: white, black, concrete #d8d8d4 planes, safety yellow on one element; Hanken Grotesk.
+   LAYOUT: small header, project index, then one full-width band per project: media, then what it does and what it's built with. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1a19);--ink:light-dark(#111111,#f1f0ec);--mute:light-dark(#55554f,#b4b3ad);--plane:light-dark(#d8d8d4,#2b2b29);--line:light-dark(#c9c9c4,#3a3a37);--y:#ffe600}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.08;text-wrap:balance;font-weight:600}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{font-weight:600;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.top span:last-child{color:var(--mute);font-weight:500}
+.intro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,64px);align-items:end;margin-top:clamp(28px,5vw,64px)}
+.intro h1{font-size:clamp(34px,5vw,52px);letter-spacing:-.02em}
+.intro p{color:var(--mute);margin:0;max-width:56ch}
+.index{list-style:none;margin:clamp(28px,4vw,48px) 0 0;padding:0;border-top:2px solid var(--ink)}
+.index a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;min-height:44px;align-items:center}
+.index a:hover b{background:var(--y);color:#111}
+.index b{font-weight:600;font-size:18px;padding:0 4px;margin-left:-4px}
+.index span{color:var(--mute);font-size:14px;text-align:right}
+@media(max-width:760px){.intro{grid-template-columns:1fr}.index a{grid-template-columns:1fr}.index span{text-align:left}}
+</style>
+<header class="band wrap" style="padding-bottom:0">
+  <div class="top"><span>Shabian Jashone Sasikumar</span><span>Computing Science · Coventry University London</span></div>
+  <div class="intro">
+    <h1>Five projects: websites, web apps and desktop software.</h1>
+    <p>Each project below has a short explanation of what it does and what I built it with, plus a demo video or screenshots of it running. You can open the Essenza website and use it yourself.</p>
+  </div>
+  <ol class="index">
+    <li><a href="#green"><b>Green Journey Advisor</b><span>Eco-friendly travel planning website · demo video</span></a></li>
+    <li><a href="#essenza"><b>Essenza Perfumes</b><span>Luxury brand website and shop · live site</span></a></li>
+    <li><a href="#route"><b>Delivery Route Optimizer</b><span>Route-planning desktop app · Python</span></a></li>
+    <li><a href="#cpu"><b>CPU Scheduling System</b><span>Operating-systems simulator · Python</span></a></li>
+    <li><a href="#dhs"><b>Divine Health System</b><span>Healthcare appointment booking · Python</span></a></li>
+  </ol>
+</header>
+
+<style>
+.proj{border-top:2px solid var(--ink);padding-top:22px;margin-top:clamp(32px,5vw,72px)}
+.ph{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.ph h2{font-size:clamp(28px,3.6vw,42px)}
+.ph span{color:var(--mute);font-size:14px}
+.body{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(22px,3.5vw,52px);align-items:start}
+.media{background:var(--plane);padding:clamp(8px,1.2vw,14px)}
+.media video,.media img{display:block;width:100%;height:auto;background:#000}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,1.2vw,14px)}
+.media figure{margin:0}
+.media figcaption{font-size:13px;color:var(--mute);padding:8px 2px 2px}
+.shot{border:0;padding:0;background:none;cursor:zoom-in;display:block;width:100%}
+.txt p{margin:0 0 14px;color:var(--mute)}
+.txt p.lead{color:var(--ink);font-size:17px}
+.txt h3{font-size:15px;margin:18px 0 8px}
+.txt ul{margin:0;padding-left:18px}.txt li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0!important;margin:0}
+.tags li{font-size:13px;border:1px solid var(--line);padding:3px 10px;margin:0}
+.go{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;margin-top:20px;background:var(--y);color:#111;font-weight:600;text-decoration:none}
+@media(max-width:900px){.body{grid-template-columns:1fr}}
+</style>
+<main class="band wrap" style="padding-top:0">
+
+  <section class="proj" id="green">
+    <div class="ph"><h2>Green Journey Advisor</h2><span>Website · HCI and Web Development coursework · 2025</span></div>
+    <div class="body">
+      <div class="media">
+        <video controls preload="metadata" playsinline poster="media/green-journey-poster.jpg">
+          <source src="media/green-journey.mp4" type="video/mp4">
+        </video>
+        <figcaption>My recorded walkthrough of the working site, about 10 minutes</figcaption>
+      </div>
+      <div class="txt">
+        <p class="lead">A website that helps people in London choose the greenest way to travel and see how much carbon each journey saves.</p>
+        <h3>What it does</h3>
+        <ul>
+          <li>The user enters a start and destination station (zones 1–9) and a preferred way to travel.</li>
+          <li>It returns several route options, each showing total travel time, estimated fare, CO₂ emitted and CO₂ saved compared with going by car.</li>
+          <li>Each option has a map of the route and step-by-step legs.</li>
+          <li>If a station name is misspelled, it says so clearly instead of failing without explanation.</li>
+          <li>It has registration with a live password-strength meter, plus login, a personal account area and a contact form.</li>
+        </ul>
+        <h3>Focus</h3>
+        <p>This was a human–computer interaction project, so the design centres on clear navigation, readable layouts, helpful error messages and accessible forms.</p>
+        <ul class="tags"><li>WordPress</li><li>HTML/CSS</li><li>JavaScript</li><li>Maps integration</li><li>UX design</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="proj" id="essenza">
+    <div class="ph"><h2>Essenza Perfumes</h2><span>Brand website and online shop · 2026</span></div>
+    <div class="body">
+      <div class="media"><img src="media/essenza.webp" alt="Essenza's three perfume bottles, Eclipse, Athena and Zeus, in a still from the brand film" loading="lazy" width="1280" height="720"></div>
+      <div class="txt">
+        <p class="lead">A luxury website and shop for a perfume brand with three signature sets: Eclipse, Athena and Zeus.</p>
+        <h3>What it does</h3>
+        <ul>
+          <li>An animated intro and a hero section with the gold panther logo over drifting gold dust.</li>
+          <li>A brand film, plus a short film for each scent.</li>
+          <li>Product cards with a working shopping bag and an ordering flow.</li>
+          <li>A layout designed for phones first, because most customers buy on mobile.</li>
+        </ul>
+        <ul class="tags" style="margin-top:18px"><li>HTML/CSS/JavaScript</li><li>Canvas animation</li><li>E-commerce UX</li><li>Brand design</li></ul>
+        <a class="go" href="essenza/" target="_blank" rel="noopener">Open the live website</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="proj" id="route">
+    <div class="ph"><h2>Delivery Route Optimizer</h2><span>Desktop app · Python · 2025</span></div>
+    <div class="body">
+      <div class="media duo">
+        <figure><button class="shot" data-full="media/route-compare.webp"><img src="media/route-compare.webp" alt="Route optimizer comparing three algorithms on six London landmarks" loading="lazy" width="1400" height="850"></button><figcaption>Comparing three algorithms on six London stops</figcaption></figure>
+        <figure><button class="shot" data-full="media/route-complexity.webp"><img src="media/route-complexity.webp" alt="Complexity analysis tab with explanations and a bar chart" loading="lazy" width="1400" height="850"></button><figcaption>Complexity analysis tab</figcaption></figure>
+      </div>
+      <div class="txt">
+        <p class="lead">A tool that works out the shortest round trip for a delivery driver who has several stops to visit.</p>
+        <h3>What it does</h3>
+        <ul>
+          <li>The user adds stops by UK postcode, through a free postcode lookup, or picks from London landmarks.</li>
+          <li>It solves the route three ways (Nearest Neighbour, Best-First Search and 2-Opt) and compares the distance and speed of each.</li>
+          <li>It draws each route on a real street map, with an animated vehicle and the distance of each leg.</li>
+          <li>It explains each algorithm's efficiency in plain language with charts, and exports results to a file.</li>
+        </ul>
+        <ul class="tags" style="margin-top:18px"><li>Python</li><li>Tkinter</li><li>Matplotlib</li><li>OpenStreetMap / Leaflet</li><li>Algorithms</li></ul>
+        <a class="go" href="https://github.com/shabianjashone/My-Projects#1-delivery-route-optimizer" target="_blank" rel="noopener">View the code on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="proj" id="cpu">
+    <div class="ph"><h2>CPU Scheduling System</h2><span>Desktop app · Python · 2025</span></div>
+    <div class="body">
+      <div class="media duo">
+        <figure><button class="shot" data-full="media/cpu-gantt.webp"><img src="media/cpu-gantt.webp" alt="Round Robin Gantt chart for six jobs with a results table" loading="lazy" width="1400" height="856"></button><figcaption>Round Robin Gantt chart for six jobs</figcaption></figure>
+        <figure><button class="shot" data-full="media/cpu-chart.webp"><img src="media/cpu-chart.webp" alt="Bar chart comparing wait and turnaround times for FCFS, SJF and Round Robin" loading="lazy" width="1400" height="856"></button><figcaption>Wait and turnaround times compared</figcaption></figure>
+      </div>
+      <div class="txt">
+        <p class="lead">A visual simulator that shows how a computer decides which task to run next.</p>
+        <h3>What it does</h3>
+        <ul>
+          <li>The user adds jobs with their run times and sets the time slice for Round Robin.</li>
+          <li>It runs three scheduling methods side by side: First Come First Served, Shortest Job First and Round Robin.</li>
+          <li>It plays an animated Gantt chart showing which job runs when.</li>
+          <li>It shows each job's waiting and turnaround times, compares the methods on a chart, and includes a system benchmark tab.</li>
+        </ul>
+        <ul class="tags" style="margin-top:18px"><li>Python</li><li>PyQt6</li><li>Matplotlib</li><li>Operating systems</li></ul>
+        <a class="go" href="https://github.com/shabianjashone/My-Projects#2-cpu-scheduling-system" target="_blank" rel="noopener">View the code on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="proj" id="dhs">
+    <div class="ph"><h2>Divine Health System</h2><span>Desktop app · Python · 2025</span></div>
+    <div class="body">
+      <div class="media">
+        <figure><button class="shot" data-full="media/dhs-dashboard.webp"><img src="media/dhs-dashboard.webp" alt="Dashboard with appointment totals, recent appointments and upcoming appointment cards" loading="lazy" width="1400" height="856"></button><figcaption>Dashboard</figcaption></figure>
+        <div class="duo" style="margin-top:12px">
+          <figure><button class="shot" data-full="media/dhs-booking.webp"><img src="media/dhs-booking.webp" alt="Booking screen with a calendar, patient, symptoms, doctor and time slot" loading="lazy" width="1400" height="856"></button><figcaption>Booking an appointment</figcaption></figure>
+          <figure><button class="shot" data-full="media/dhs-graph.webp"><img src="media/dhs-graph.webp" alt="Graph comparing binary and linear search as appointments grow" loading="lazy" width="1400" height="856"></button><figcaption>Search performance graph</figcaption></figure>
+        </div>
+      </div>
+      <div class="txt">
+        <p class="lead">An NHS-style system for booking doctor appointments, with a dashboard for staff.</p>
+        <h3>What it does</h3>
+        <ul>
+          <li>Staff register patients and book appointments from a calendar with available time slots.</li>
+          <li>The patient's symptoms are matched to the right kind of specialist, such as cardiology for heart palpitations.</li>
+          <li>Double bookings are detected automatically, using a fast binary search.</li>
+          <li>The dashboard shows totals, upcoming appointments and patient search, with graphs comparing the search methods.</li>
+        </ul>
+        <ul class="tags" style="margin-top:18px"><li>Python</li><li>PyQt6</li><li>Object-oriented design</li><li>Search algorithms</li></ul>
+        <a class="go" href="https://github.com/shabianjashone/My-Projects#3-divine-health-system" target="_blank" rel="noopener">View the code on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+dialog{border:0;padding:0;max-width:min(96vw,1400px);background:transparent}
+dialog::backdrop{background:rgba(0,0,0,.82)}
+dialog img{display:block;max-width:100%;max-height:86vh;height:auto}
+dialog button{position:fixed;top:12px;right:12px;min-width:48px;min-height:48px;border:0;background:var(--y);color:#111;font:600 15px "Hanken Grotesk",sans-serif;cursor:pointer}
+</style>
+<footer class="band wrap">© 2026 Shabian Jashone Sasikumar. Screenshots were taken from the running apps.</footer>
+<dialog id="lb" aria-label="Enlarged screenshot"><button type="button" id="lbx">Close</button><img id="lbi" alt=""></dialog>
+
+<script>
+{
+  const lb=document.getElementById('lb'),img=document.getElementById('lbi');
+  document.querySelectorAll('.shot').forEach(b=>b.addEventListener('click',()=>{
+    const s=b.querySelector('img');img.src=b.dataset.full;img.alt=s.alt;
+    try{lb.showModal()}catch(e){lb.setAttribute('open','')}
+  }));
+  const close=()=>{try{lb.close()}catch(e){lb.removeAttribute('open')}};
+  document.getElementById('lbx').addEventListener('click',close);
+  lb.addEventListener('click',e=>{if(e.target===lb)close()});
+}
+</script>
+</body>
+</html>
