@@ -37,12 +37,13 @@ a{color:inherit}
 <header class="band wrap" style="padding-bottom:0">
   <div class="top"><span>Shabian Jashone Sasikumar</span><span>Computing Science · Coventry University London</span></div>
   <div class="intro">
-    <h1>Five projects: websites, web apps and desktop software.</h1>
+    <h1>Six projects: websites, apps and desktop software.</h1>
     <p>Each project below has a short explanation of what it does and what I built it with, plus a demo video or screenshots of it running. You can open the Essenza website and use it yourself.</p>
   </div>
   <ol class="index">
     <li><a href="#green"><b>Green Journey Advisor</b><span>Eco-friendly travel planning website · demo video</span></a></li>
     <li><a href="#essenza"><b>Essenza Perfumes</b><span>Luxury brand website and shop · live site</span></a></li>
+    <li><a href="#powerworld"><b>Power World Gyms member app</b><span>Mobile app design and pitch · 8 screens</span></a></li>
     <li><a href="#route"><b>Delivery Route Optimizer</b><span>Route-planning desktop app · Python</span></a></li>
     <li><a href="#cpu"><b>CPU Scheduling System</b><span>Operating-systems simulator · Python</span></a></li>
     <li><a href="#dhs"><b>Divine Health System</b><span>Healthcare appointment booking · Python</span></a></li>
@@ -113,6 +114,48 @@ a{color:inherit}
         </ul>
         <ul class="tags" style="margin-top:18px"><li>HTML/CSS/JavaScript</li><li>Canvas animation</li><li>E-commerce UX</li><li>Brand design</li></ul>
         <a class="go" href="essenza/" target="_blank" rel="noopener">Open the live website</a>
+      </div>
+    </div>
+  </section>
+
+<style>
+.strip{display:flex;gap:clamp(10px,1.4vw,16px);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.strip figure{flex:0 0 clamp(170px,22vw,240px);scroll-snap-align:start;margin:0}
+.strip img{border-radius:18px}
+.wide{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(18px,3vw,28px)}
+.wide .txt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,48px)}
+@media(max-width:900px){.wide .txt{grid-template-columns:1fr}}
+</style>
+  <section class="proj" id="powerworld">
+    <div class="ph"><h2>Power World Gyms member app</h2><span>Mobile app design and client pitch · 2026</span></div>
+    <div class="wide">
+      <div class="media strip" tabindex="0" aria-label="App screens, scroll sideways">
+          <figure><button class="shot" data-full="media/powerworld/home.webp"><img src="media/powerworld/home.webp" alt="Home: membership, live gym crowd and tonight's classes" loading="lazy" width="780" height="1688"></button><figcaption>Home: membership, live gym crowd and tonight's classes</figcaption></figure>
+          <figure><button class="shot" data-full="media/powerworld/checkin.webp"><img src="media/powerworld/checkin.webp" alt="Digital card and QR check-in" loading="lazy" width="780" height="1688"></button><figcaption>Digital card and QR check-in</figcaption></figure>
+          <figure><button class="shot" data-full="media/powerworld/branches.webp"><img src="media/powerworld/branches.webp" alt="Branches with live crowd levels" loading="lazy" width="780" height="1688"></button><figcaption>Branches with live crowd levels</figcaption></figure>
+          <figure><button class="shot" data-full="media/powerworld/book.webp"><img src="media/powerworld/book.webp" alt="Booking classes and trainers" loading="lazy" width="780" height="1688"></button><figcaption>Booking classes and trainers</figcaption></figure>
+          <figure><button class="shot" data-full="media/powerworld/progress.webp"><img src="media/powerworld/progress.webp" alt="Workouts and progress" loading="lazy" width="780" height="1688"></button><figcaption>Workouts and progress</figcaption></figure>
+          <figure><button class="shot" data-full="media/powerworld/live-workout.webp"><img src="media/powerworld/live-workout.webp" alt="Live workout tracker" loading="lazy" width="780" height="1688"></button><figcaption>Live workout tracker</figcaption></figure>
+          <figure><button class="shot" data-full="media/powerworld/membership.webp"><img src="media/powerworld/membership.webp" alt="Membership and renewal" loading="lazy" width="780" height="1688"></button><figcaption>Membership and renewal</figcaption></figure>
+          <figure><button class="shot" data-full="media/powerworld/trainer-studio.webp"><img src="media/powerworld/trainer-studio.webp" alt="Trainer Studio, for trainers only" loading="lazy" width="780" height="1688"></button><figcaption>Trainer Studio, for trainers only</figcaption></figure>
+      </div>
+      <p style="margin:-8px 0 0;font-size:14px;color:var(--mute)">Scroll sideways to see all 8 screens. Tap a screen to enlarge it.</p>
+      <div class="txt">
+        <div>
+          <p class="lead">A high-fidelity design for a member app for Power World Gyms, a Sri Lankan gym chain with 19 branches, which doesn't have an app yet. I designed it to pitch to the company's leadership.</p>
+          <ul class="tags"><li>Mobile UI/UX</li><li>Interactive prototype</li><li>Brand design</li><li>Product pitch</li></ul>
+        </div>
+        <div>
+          <h3 style="margin-top:0">What members can do</h3>
+          <ul>
+            <li>Check in at any branch with a QR code on their phone instead of a plastic card.</li>
+            <li>See how busy each branch is right now before they go.</li>
+            <li>Book classes and trainers, and join waitlists.</li>
+            <li>Follow workouts from their coach, log every set live and track progress.</li>
+            <li>Renew or upgrade their membership in the app.</li>
+            <li>Trainers get their own studio to upload sessions and send plans to clients.</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
