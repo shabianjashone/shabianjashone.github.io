@@ -4,85 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Theori — Redesign Concept</title>
+<title>Theori — Guaranteed Rent & Property Management</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light;--ivory:#F5F3EE;--paper:#FFFFFF;--ink:#14161B;--mute:#5E6270;--line:#E4E1D8;--cobalt:#2747F5;--cobalt-d:#1630C2;--sky:#E8ECFF;--lemon:#FFD84D;--ok:#1F9D5B;--display:Manrope,system-ui,sans-serif;--body:Inter,system-ui,sans-serif}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:88px}
-body{margin:0;background:var(--ivory);color:var(--ink);font:16px/1.6 var(--body);overflow-x:clip}
-h1,h2,h3{margin:0;font-family:var(--display);font-weight:800;line-height:1.05;letter-spacing:-.025em;text-wrap:balance}
-h2{font-size:clamp(32px,4.2vw,50px)}
-a{color:inherit}
-.band{padding:clamp(56px,8vw,120px) max(5vw,18px)}
-.wrap{max-width:1180px;margin:0 auto}
-.lede{color:var(--mute);font-size:18px;max-width:54ch;margin:16px 0 0}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font:600 16px var(--body);text-decoration:none;border:0;cursor:pointer;transition:transform .2s,background .2s}
-.btn:hover{transform:translateY(-1px)}
-.btn.ink{background:var(--ink);color:#fff}.btn.cobalt{background:var(--cobalt);color:#fff}.btn.cobalt:hover{background:var(--cobalt-d)}
-.btn.line{background:transparent;border:1.5px solid var(--ink);color:var(--ink)}
-.arrow::after{content:"→";font-size:18px}
-:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
-
-<style>
-.concept{background:var(--ink);color:#C9CBD3;font-size:13px;text-align:center;padding:8px 16px}
-.concept b{color:#fff;font-weight:600}
-header{position:sticky;top:0;z-index:40;background:rgba(245,243,238,.86);backdrop-filter:saturate(1.4) blur(14px)}
-.bar{display:flex;align-items:center;gap:28px;padding:14px max(5vw,18px);max-width:1270px;margin:0 auto}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 22px var(--display);letter-spacing:-.02em;margin-right:auto}
-.logo svg{width:34px;height:34px}
-nav.main{display:flex;gap:26px;font-weight:500;font-size:15px}
-nav.main a{text-decoration:none;color:var(--mute)}nav.main a:hover{color:var(--ink)}
-.bar .btn{min-height:44px;padding:0 18px;font-size:15px}
-.menu{display:none;width:46px;height:46px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);font-size:18px;cursor:pointer}
-@media(max-width:920px){nav.main{display:none}nav.main.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--ivory);padding:8px max(5vw,18px) 22px;border-bottom:1px solid var(--line);gap:0}nav.main.open a{padding:12px 0;font-size:18px;border-bottom:1px solid var(--line)}.menu{display:block}.bar .btn{display:none}}
-</style>
+<body data-audience="landlord">
 <div class="concept"><b>Redesign concept</b> by Shabian Jashone Sasikumar · Not the official Theori website</div>
 <header>
   <div class="bar">
-    <a class="logo" href="#top" aria-label="Theori home"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#14161B"/><path d="M7 18 17 9.5 27 18" fill="none" stroke="#FFD84D" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="12" y="19" width="10" height="7.5" rx="1.6" fill="#fff"/></svg>Theori</a>
-    <nav class="main" id="nav" aria-label="Main"><a href="#how">How it works</a><a href="#landlords">Landlords</a><a href="#tenants">Tenants</a><a href="#news">News</a><a href="#contact">Contact</a></nav>
-    <a class="btn ink" href="#contact">Free assessment</a>
+    <a class="logo" href="index.html" aria-label="Theori home"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#14161B"/><path d="M7 18 17 9.5 27 18" fill="none" stroke="#FFD84D" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="12" y="19" width="10" height="7.5" rx="1.6" fill="#fff"/></svg>Theori</a>
+    <nav class="main" id="nav" aria-label="Main"><a href="index.html" aria-current=page>Home</a><a href="landlords.html">Landlords</a><a href="tenants.html">Tenants</a><a href="news.html">News</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+    <a class="btn ink" href="contact.html?type=landlord">Free assessment</a>
     <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
   </div>
 </header>
-
-<style>
-.hero{padding-top:clamp(36px,5vw,72px)}
-.hgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;border-radius:999px;background:var(--paper);border:1px solid var(--line);font-size:14px;color:var(--mute)}
-.eyebrow b{background:var(--sky);color:var(--cobalt);border-radius:999px;padding:3px 10px;font-weight:600;font-size:13px}
-.hero h1{font-size:clamp(40px,5.6vw,72px);margin-top:22px}
-.hero h1 em{font-style:normal;color:var(--cobalt)}
-.hero .lede{font-size:19px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:44px;border-top:1px solid var(--line)}
-.facts div{padding:18px 16px 0 0}
-.facts b{display:block;font:800 26px var(--display);letter-spacing:-.02em}
-.facts span{font-size:14px;color:var(--mute)}
-.visual{position:relative;aspect-ratio:5/6;border-radius:32px;overflow:hidden;background:linear-gradient(170deg,#3A5BFF 0%,#2747F5 45%,#1630C2 100%)}
-.visual svg{position:absolute;inset:0;width:100%;height:100%}
-.float{position:absolute;background:var(--paper);border-radius:20px;box-shadow:0 24px 50px rgba(10,20,80,.28);padding:16px 18px}
-.f1{left:7%;bottom:8%;right:22%;display:flex;gap:14px;align-items:center}
-.f1 i{flex:none;width:44px;height:44px;border-radius:14px;background:#E3F5EC;color:var(--ok);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:18px}
-.f1 b{display:block;font:700 16px var(--display)}.f1 span{font-size:13px;color:var(--mute)}
-.f2{right:7%;top:8%;font-size:13px;color:var(--mute)}
-.f2 b{display:block;color:var(--ink);font:800 22px var(--display)}
-@media(max-width:860px){.hgrid{grid-template-columns:1fr}.visual{aspect-ratio:4/3.4}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
+<main>
 <section class="band hero" id="top">
   <div class="wrap hgrid">
     <div>
       <span class="eyebrow"><b>Guaranteed rent</b>One of the largest schemes in the South East</span>
       <h1>Your property, <em>fully managed.</em> Your rent, guaranteed.</h1>
       <p class="lede">Get peace of mind from experienced property specialists. We lease your home, look after everything, and pay you on time, even when it's empty.</p>
-      <div class="cta"><a class="btn cobalt arrow" href="#contact">Book a free assessment</a><a class="btn line" href="#how">How it works</a></div>
+      <div class="cta"><a class="btn cobalt arrow" href="contact.html?type=landlord">Book a free assessment</a><a class="btn line" href="landlords.html">How it works</a></div>
       <div class="facts"><div><b>1–5 yr</b><span>Lease terms</span></div><div><b>0%</b><span>Management fee</span></div><div><b>£0</b><span>Lost to empty months</span></div><div><b>26</b><span>London borough partners</span></div></div>
     </div>
     <div class="visual" aria-hidden="true">
@@ -110,30 +54,12 @@ nav.main a{text-decoration:none;color:var(--mute)}nav.main a:hover{color:var(--i
   </div>
 </section>
 
-<style>
-.strip{border-block:1px solid var(--line);overflow:hidden;padding:22px 0;background:var(--paper)}
-.track{display:flex;gap:44px;width:max-content;animation:slide 60s linear infinite;font:600 15px var(--display);color:#8A8D98;white-space:nowrap}
-.track span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--lemon);margin-right:14px;vertical-align:middle}
-@keyframes slide{to{transform:translateX(-50%)}}
-.strip:hover .track{animation-play-state:paused}
-</style>
-<div class="strip" aria-label="Local authority partners"><div class="track" id="track"></div></div>
-
-<style>
-.how{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:start}
-.how .sticky{position:sticky;top:110px}
-.tl{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.tl li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;padding:26px;background:var(--paper);border-radius:24px;border:1px solid var(--line)}
-.tl li b{font:800 15px var(--display);color:var(--cobalt);background:var(--sky);width:48px;height:48px;border-radius:16px;display:grid;place-items:center}
-.tl h3{font-size:21px;margin-bottom:6px}.tl p{margin:0;color:var(--mute)}
-@media(max-width:860px){.how{grid-template-columns:1fr}.how .sticky{position:static}.tl li{grid-template-columns:1fr;gap:14px}}
-</style>
-<section class="band" id="how">
+<div class="strip" aria-label="Local authority partners"><div class="track" id="track"></div></div><section class="band" id="how">
   <div class="wrap how">
     <div class="sticky">
       <h2>Letting, without the uncertainty.</h2>
       <p class="lede">New legislation, difficult tenants and unreliable income come with letting. Our Guaranteed Rent Scheme takes all of that off your hands.</p>
-      <a class="btn ink arrow" href="#contact" style="margin-top:28px">Register your property</a>
+      <a class="btn ink arrow" href="landlords.html" style="margin-top:28px">Explore the scheme</a>
     </div>
     <ol class="tl">
       <li><b>01</b><div><h3>Register your property</h3><p>Tell us about your home online or by phone. It takes a couple of minutes.</p></div></li>
@@ -144,19 +70,6 @@ nav.main a{text-decoration:none;color:var(--mute)}nav.main a:hover{color:var(--i
   </div>
 </section>
 
-<style>
-#landlords{background:var(--ink);color:#fff;border-radius:40px;margin:0 max(2vw,8px)}
-#landlords .lede{color:#A9ACB8}
-.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:48px}
-.tile{background:#1E2129;border:1px solid #2A2E39;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:10px}
-.tile h3{font-size:22px}.tile p{margin:0;color:#A9ACB8}
-.tile .ic{width:44px;height:44px;border-radius:14px;background:#2A2E39;display:grid;place-items:center;margin-bottom:8px}
-.t1{grid-column:span 3;background:var(--cobalt);border:0}.t1 p{color:#DCE2FF}.t1 .ic{background:rgba(255,255,255,.16)}
-.t2{grid-column:span 3}.t3,.t4,.t5{grid-column:span 2}
-.t1 .big{font:800 clamp(56px,7vw,84px)/1 var(--display);letter-spacing:-.04em;margin-top:auto}
-@media(max-width:900px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.t1,.t2{grid-column:span 2}.t3,.t4{grid-column:span 1}.t5{grid-column:span 2}}
-@media(max-width:540px){.bento{grid-template-columns:1fr}.t1,.t2,.t3,.t4,.t5{grid-column:auto}}
-</style>
 <section class="band" id="landlords">
   <div class="wrap">
     <h2>Why landlords choose Theori</h2>
@@ -168,214 +81,51 @@ nav.main a{text-decoration:none;color:var(--mute)}nav.main a:hover{color:var(--i
       <div class="tile t4"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFD84D" stroke-width="2" stroke-linecap="round"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></span><h3>Council-backed demand</h3><p>We work with local authority partners across London and the South East.</p></div>
       <div class="tile t5"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFD84D" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span><h3>Protected property</h3><p>Malicious damage by occupiers is covered, in line with your lease and inventory.</p></div>
     </div>
+    <a class="btn" href="landlords.html#compare" style="background:#fff;color:#14161B;margin-top:28px">Compare with private renting →</a>
   </div>
 </section>
 
-<style>
-.ten{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,80px);align-items:center}
-.links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
-.links a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:64px;padding:0 4px;border-bottom:1px solid var(--line);text-decoration:none;font:600 17px var(--display)}
-.links a:nth-child(odd){margin-right:24px}
-.links a::after{content:"→";color:var(--mute);transition:transform .2s}
-.links a:hover::after{transform:translateX(4px);color:var(--cobalt)}
-.urgent{display:flex;gap:14px;align-items:center;background:#FFF4CC;border-radius:20px;padding:18px 20px;margin-top:26px;text-decoration:none}
-.urgent b{font:700 16px var(--display)}.urgent span{display:block;font-size:14px;color:#6B5A12}
-@media(max-width:860px){.ten{grid-template-columns:1fr}}@media(max-width:520px){.links{grid-template-columns:1fr}.links a:nth-child(odd){margin-right:0}}
-</style>
 <section class="band" id="tenants">
   <div class="wrap ten">
     <div>
       <h2>Living in a Theori home?</h2>
       <p class="lede">Everything you need in one place, from reporting a repair to getting support with rent.</p>
-      <a class="urgent" href="#contact"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#B58A00" stroke-width="2" stroke-linecap="round"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg><div><b>Emergency guidance</b><span>Gas leak, flooding or no heating? Start here.</span></div></a>
+      <a class="urgent" href="tenants.html#emergency"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#B58A00" stroke-width="2" stroke-linecap="round"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></svg><div><b>Emergency guidance</b><span>Gas leak, flooding or no heating? Start here.</span></div></a>
     </div>
     <nav class="links" aria-label="Tenant help">
-      <a href="#contact">Repairs and maintenance</a><a href="#contact">Rent and money support</a>
-      <a href="#contact">Moving in and out</a><a href="#contact">Safety and saving energy</a>
-      <a href="#contact">What to expect</a><a href="#contact">Health and wellbeing</a>
+      <a href="tenants.html#help">Repairs and maintenance</a><a href="tenants.html#help">Rent and money support</a>
+      <a href="tenants.html#help">Moving in and out</a><a href="tenants.html#help">Safety and saving energy</a>
+      <a href="tenants.html#help">What to expect</a><a href="tenants.html#help">Health and wellbeing</a>
     </nav>
   </div>
 </section>
 
-<style>
-#news{background:var(--paper);border-top:1px solid var(--line)}
-.nhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
-.filters{display:flex;gap:6px;background:var(--ivory);padding:5px;border-radius:999px;border:1px solid var(--line);flex-wrap:wrap}
-.filters button{min-height:40px;padding:0 16px;border-radius:999px;border:0;background:transparent;color:var(--mute);font:600 14px var(--body);cursor:pointer}
-.filters button[aria-pressed=true]{background:var(--ink);color:#fff}
-.ngrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);margin-top:40px}
-.feat{text-decoration:none;display:flex;flex-direction:column;gap:16px}
-.feat .art{aspect-ratio:16/10;border-radius:24px;overflow:hidden}
-.feat h3{font-size:clamp(24px,2.6vw,32px)}
-.art svg{width:100%;height:100%;display:block}
-.list{display:flex;flex-direction:column}
-.row{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none}
-.row:first-child{padding-top:0}
-.row .art{aspect-ratio:1;border-radius:16px;overflow:hidden}
-.row h3{font-size:17px;line-height:1.3;letter-spacing:-.01em;margin-top:4px}
-.meta{font-size:13px;color:var(--mute);display:flex;gap:10px;align-items:center}
-.meta i{font-style:normal;font-weight:600;color:var(--cobalt)}
-.feat:hover h3,.row:hover h3{color:var(--cobalt)}
-.more{margin-top:22px}
-@media(max-width:860px){.ngrid{grid-template-columns:1fr}}
-</style>
-<section class="band" id="news">
+<section class="band" id="news"><div class="wrap">
+  <div class="nhead"><div><h2>News &amp; insights</h2><p class="lede">The latest news, industry insights and practical advice from Theori.</p></div><a class="btn line" href="news.html">All articles</a></div>
+  <div class="ngrid"><div id="feat"></div><div class="list" id="list"></div></div>
+</div></section><section class="band" id="contact"><div class="wrap cta-card">
+  <div><h2>Book a free assessment today.</h2><p>Find out what your property could earn with guaranteed rent. No obligation, no management fee.</p><a class="btn" href="contact.html?type=landlord" style="background:#fff;color:#14161B;margin-top:26px">Book your assessment →</a></div>
+  <div class="cbox"><a href="tel:+442089881091"><small>Call</small><b>020 8988 1091</b></a><a href="mailto:info@theori.co.uk"><small>Email</small><b>info@theori.co.uk</b></a></div>
+</div></section>
+</main>
+<footer class="foot">
   <div class="wrap">
-    <div class="nhead">
-      <div><h2>News &amp; insights</h2><p class="lede">The latest news, industry insights and practical advice from Theori.</p></div>
-      <div class="filters" id="filters" role="group" aria-label="Filter articles"></div>
-    </div>
-    <div class="ngrid"><div id="feat"></div><div><div class="list" id="list"></div><button class="btn line more" id="more" type="button">Show more articles</button></div></div>
+    <div><a class="logo" href="index.html"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#14161B"/><path d="M7 18 17 9.5 27 18" fill="none" stroke="#FFD84D" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="12" y="19" width="10" height="7.5" rx="1.6" fill="#fff"/></svg>Theori</a><p style="margin:0;max-width:34ch">Guaranteed rent and fully managed lettings across London and the South East.</p></div>
+    <div><h4>Landlords</h4><a href="landlords.html">Guaranteed Rent Scheme</a><a href="landlords.html#compare">Guaranteed vs private rent</a><a href="landlords.html#faq">Landlord FAQs</a><a href="contact.html?type=landlord">Book an assessment</a></div>
+    <div><h4>Tenants</h4><a href="tenants.html#emergency">Emergency guidance</a><a href="tenants.html#help">Repairs and maintenance</a><a href="tenants.html#help">Rent and money support</a><a href="contact.html?type=tenant">Contact us</a></div>
+    <div><h4>Company</h4><a href="about.html">About us</a><a href="about.html#accreditations">Accreditations</a><a href="news.html">News</a><a href="contact.html">Contact</a></div>
+    <div class="legal"><span>Theori Housing Management Services Ltd · Company no. 04048450 · Olive Tree Centre, 472a Larkshall Road, London E4 9HH</span><span>Concept by Shabian Jashone Sasikumar</span></div>
   </div>
-</section>
-
-<style>
-#contact{padding-bottom:clamp(40px,5vw,64px)}
-.cta-card{background:var(--cobalt);color:#fff;border-radius:40px;padding:clamp(36px,6vw,80px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;position:relative;overflow:hidden}
-.cta-card::after{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;background:rgba(255,255,255,.07)}
-.cta-card h2{font-size:clamp(34px,4.6vw,56px)}
-.cta-card p{color:#DCE2FF;font-size:18px;margin:16px 0 0}
-.cbox{position:relative;z-index:1;display:grid;gap:10px}
-.cbox a,.cbox div{display:flex;flex-direction:column;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:20px;padding:16px 20px;text-decoration:none}
-.cbox small{font-size:13px;color:#C9D2FF}.cbox b{font:700 19px var(--display)}
-footer{padding:28px max(5vw,18px) 110px;color:var(--mute);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}
-@media(max-width:860px){.cta-card{grid-template-columns:1fr}}
-</style>
-<section class="band" id="contact">
-  <div class="wrap cta-card">
-    <div><h2>Book a free assessment today.</h2><p>Find out what your property could earn with guaranteed rent. No obligation, no management fee.</p></div>
-    <div class="cbox">
-      <a href="tel:+442089881091"><small>Call</small><b>020 8988 1091</b></a>
-      <a href="mailto:info@theori.co.uk"><small>Email</small><b>info@theori.co.uk</b></a>
-      <div><small>Visit</small><b style="font-size:16px">Olive Tree Centre, 472a Larkshall Road, London E4 9HH</b></div>
-    </div>
-  </div>
-</section>
-<footer><div class="wrap"><span>Theori Housing Management Services Ltd · Company no. 04048450 · The Property Ombudsman · Trading Standards Approved Code</span><span>Concept by Shabian Jashone Sasikumar</span></div></footer>
-
-<style>
-.launch{position:fixed;right:max(2vw,16px);bottom:max(2vw,16px);z-index:60;display:flex;align-items:center;gap:12px;padding:8px 20px 8px 8px;min-height:60px;border-radius:999px;border:0;background:var(--ink);color:#fff;font:600 15px var(--body);text-align:left;cursor:pointer;box-shadow:0 18px 40px rgba(20,22,27,.3);transition:transform .25s,opacity .25s}
-.orb{flex:none;width:44px;height:44px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#7E93FF,#2747F5 60%,#1630C2);position:relative}
-.launch .orb::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid #2747F5;opacity:.5;animation:pulse 2.4s ease-out infinite}
-@keyframes pulse{from{transform:scale(.9);opacity:.6}to{transform:scale(1.35);opacity:0}}
-.launch small{display:block;font-size:12px;color:#A9ACB8;font-weight:500}
-body.chat-open .launch{opacity:0;pointer-events:none;transform:translateY(12px)}
-.scrim{position:fixed;inset:0;z-index:69;background:rgba(20,22,27,.28);opacity:0;pointer-events:none;transition:opacity .3s}
-body.chat-open .scrim{opacity:1;pointer-events:auto}
-.panel{position:fixed;top:12px;right:12px;bottom:12px;z-index:70;width:min(420px,calc(100vw - 24px));background:var(--paper);border-radius:28px;box-shadow:0 30px 80px rgba(20,22,27,.3);display:flex;flex-direction:column;overflow:hidden;transform:translateX(calc(100% + 24px));transition:transform .4s cubic-bezier(.2,.8,.2,1),visibility .4s;visibility:hidden}
-body.chat-open .panel{transform:none;visibility:visible}
-.phead{display:flex;align-items:center;gap:12px;padding:18px 18px 16px;border-bottom:1px solid var(--line)}
-.phead .orb{width:40px;height:40px}
-.phead b{display:block;font:700 17px var(--display)}.phead span{font-size:13px;color:var(--ok)}
-.phead span::before{content:"●";margin-right:6px;font-size:9px;vertical-align:middle}
-.x{margin-left:auto;width:44px;height:44px;border-radius:50%;border:0;background:var(--ivory);color:var(--ink);font-size:22px;cursor:pointer}
-.log{flex:1;overflow-y:auto;padding:20px 18px;display:flex;flex-direction:column;gap:12px}
-.msg{max-width:86%;padding:12px 15px;border-radius:18px;font-size:15px;line-height:1.5}
-.msg.bot{background:var(--ivory);border-top-left-radius:6px}
-.msg.me{background:var(--cobalt);color:#fff;align-self:flex-end;border-top-right-radius:6px}
-.typing{display:flex;gap:4px;padding:16px 15px}.typing i{width:7px;height:7px;border-radius:50%;background:#A9ACB8;animation:dot 1s infinite}
-.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
-@keyframes dot{50%{opacity:.25;transform:translateY(-3px)}}
-.sugg{display:flex;flex-wrap:wrap;gap:8px;padding:0 18px 14px}
-.sugg button{min-height:38px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:0 14px;font:500 14px var(--body);cursor:pointer}
-.sugg button:hover{border-color:var(--cobalt);color:var(--cobalt)}
-form.inp{display:flex;gap:8px;padding:8px;margin:0 12px 10px;border:1px solid var(--line);border-radius:20px;background:var(--ivory)}
-form.inp input{flex:1;min-height:44px;border:0;background:transparent;color:var(--ink);padding:0 8px;font:16px var(--body);outline:none}
-form.inp button{width:44px;height:44px;border-radius:14px;border:0;background:var(--cobalt);color:#fff;font-size:18px;cursor:pointer}
-.pnote{font-size:12px;color:var(--mute);text-align:center;padding:0 18px 14px;margin:0}
-@media(max-width:560px){.panel{top:auto;left:0;right:0;bottom:0;width:100%;height:88svh;border-radius:28px 28px 0 0;transform:translateY(100%)}.launch small{display:none}.launch{min-height:56px}}
-</style>
+</footer>
 <button class="launch" id="launch" aria-controls="panel" aria-expanded="false"><span class="orb" aria-hidden="true"></span><span>Ask Theori<small>Instant answers, 24/7</small></span></button>
 <div class="scrim" id="scrim"></div>
 <aside class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="ptitle" aria-hidden="true">
   <div class="phead"><span class="orb" aria-hidden="true"></span><div><b id="ptitle">Ask Theori</b><span>Online now</span></div><button class="x" id="close" aria-label="Close assistant">×</button></div>
   <div class="log" id="log" aria-live="polite"></div>
   <div class="sugg" id="sugg"></div>
-  <form class="inp" id="askf"><label class="sr" for="q">Ask a question</label><input id="q" placeholder="Ask about fees, damage, pets…" autocomplete="off"><button type="submit" aria-label="Send">↑</button></form>
+  <form class="inp" id="askf"><label class="sr" for="q">Ask a question</label><input id="q" placeholder="Ask about fees, repairs, pets…" autocomplete="off"><button type="submit" aria-label="Send">↑</button></form>
   <p class="pnote">Concept preview: answers come from Theori's current FAQ. The live version would use AI trained on all of Theori's guides.</p>
 </aside>
-
-<script>
-{
-  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const menu = document.getElementById('menu'), nav = document.getElementById('nav');
-  menu.addEventListener('click', () => { const o = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', o); });
-  nav.addEventListener('click', e => { if (e.target.tagName === 'A') { nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); } });
-
-  const B = ['Barking and Dagenham','Barnet','Bromley','Camden','City of London','Croydon','Ealing','Enfield','Greenwich','Hackney','Hammersmith and Fulham','Haringey','Harrow','Havering','Hillingdon','Hounslow','Islington','Kensington and Chelsea','Lambeth','Newham','Redbridge','Richmond','Southwark','Tower Hamlets','Westminster','Waltham Forest'];
-  document.getElementById('track').innerHTML = [...B, ...B].map(b => `<span>${b}</span>`).join('');
-
-  const POSTS = [
-    ['How to keep cool during a heatwave', '2026-07-13', 'Tenants'],
-    ['Supporting Local Communities Through Quality Housing', '2026-07-02', 'Community'],
-    ['What Makes a Property Suitable for Guaranteed Rent?', '2026-06-15', 'Landlords'],
-    ["The Renters' Rights Act: What Every Landlord Needs to Know", '2026-05-09', 'Landlords'],
-    ['How We Protect Your Property Throughout the Lease', '2026-04-25', 'Landlords'],
-    ['How Theori Manages Your Property Through Guaranteed Rent', '2026-04-23', 'Landlords'],
-    ['The Benefits of Long-Term Leasing for Landlords', '2026-03-10', 'Landlords'],
-    ['How Guaranteed Rent Gives Landlords Predictable Cash Flow', '2026-03-05', 'Landlords'],
-    ['Why More Landlords Are Choosing Guaranteed Rent', '2026-02-20', 'Landlords'],
-    ['What Happens After You Register Your Property?', '2026-01-28', 'Landlords'],
-    ['Why Professional Housing Management Matters', '2026-01-17', 'Landlords'],
-    ['How to keep your property warm in the winter', '2025-12-12', 'Tenants']
-  ];
-  const PAL = { Landlords: ['#2747F5', '#FFD84D'], Tenants: ['#14161B', '#7E93FF'], Community: ['#E8ECFF', '#2747F5'] };
-  const SHAPES = [
-    (a, b) => `<path d="M90 150 160 92l70 58v70H90z" fill="${b}"/><rect x="146" y="180" width="28" height="40" rx="14" fill="${a}"/>`,
-    (a, b) => `<rect x="70" y="170" width="34" height="50" rx="8" fill="${b}" opacity=".5"/><rect x="118" y="140" width="34" height="80" rx="8" fill="${b}" opacity=".7"/><rect x="166" y="110" width="34" height="110" rx="8" fill="${b}" opacity=".85"/><rect x="214" y="80" width="34" height="140" rx="8" fill="${b}"/>`,
-    (a, b) => `<circle cx="140" cy="140" r="46" fill="none" stroke="${b}" stroke-width="18"/><path d="M174 172l70 54" stroke="${b}" stroke-width="18" stroke-linecap="round"/>`,
-    (a, b) => `<rect x="80" y="90" width="160" height="130" rx="18" fill="${b}"/><g fill="${a}" opacity=".85"><rect x="102" y="140" width="26" height="22" rx="5"/><rect x="138" y="140" width="26" height="22" rx="5"/><rect x="174" y="140" width="26" height="22" rx="5"/><rect x="102" y="172" width="26" height="22" rx="5"/></g>`,
-    (a, b) => `<circle cx="160" cy="150" r="62" fill="${b}"/><path d="M120 150a40 40 0 0 1 80 0" fill="none" stroke="${a}" stroke-width="10" stroke-linecap="round"/>`
-  ];
-  const art = (c, i) => { const [a, b] = PAL[c]; return `<svg viewBox="0 0 320 300" preserveAspectRatio="xMidYMid slice"><rect width="320" height="300" fill="${a}"/><circle cx="290" cy="20" r="90" fill="${b}" opacity=".14"/>${SHAPES[i % SHAPES.length](a, b)}</svg>`; };
-  const fmt = d => new Date(d + 'T12:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
-  const CATS = ['All', 'Landlords', 'Tenants', 'Community'];
-  let cat = 'All', shown = 5;
-  try { cat = localStorage.getItem('theori-cat') || 'All'; } catch (e) {}
-  const F = document.getElementById('filters'), feat = document.getElementById('feat'), list = document.getElementById('list'), more = document.getElementById('more');
-  const render = () => {
-    F.innerHTML = CATS.map(c => `<button type="button" data-c="${c}" aria-pressed="${c === cat}">${c}</button>`).join('');
-    const items = POSTS.map((p, i) => [...p, i]).filter(p => cat === 'All' || p[2] === cat);
-    if (!items.length) { feat.innerHTML = '<p class="lede">No articles in this category yet.</p>'; list.innerHTML = ''; more.hidden = true; return; }
-    const [t, d, c, i] = items[0];
-    feat.innerHTML = `<a class="feat" href="#news"><span class="art">${art(c, i)}</span><span class="meta"><i>${esc(c)}</i>${fmt(d)}</span><h3>${esc(t)}</h3></a>`;
-    const rest = items.slice(1);
-    list.innerHTML = rest.slice(0, shown).map(([t, d, c, i]) => `<a class="row" href="#news"><span class="art">${art(c, i)}</span><span><span class="meta"><i>${esc(c)}</i>${fmt(d)}</span><h3>${esc(t)}</h3></span></a>`).join('');
-    more.hidden = rest.length <= shown;
-  };
-  F.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; cat = b.dataset.c; shown = 5; try { localStorage.setItem('theori-cat', cat); } catch (er) {} render(); });
-  more.addEventListener('click', () => { shown += 6; render(); });
-  render();
-
-  const FAQ = [
-    { q: 'Is there a management fee?', k: ['fee', 'fees', 'cost', 'bill', 'bills', 'charge', 'pay', 'commission'], a: "There's no standard management fee. You still cover your own mortgage, buildings insurance, structural repairs and any compliance costs agreed in the lease." },
-    { q: 'Does it need furnishing?', k: ['furnish', 'furnished', 'furniture', 'white goods', 'fridge', 'cooker'], a: "No furnishing needed. The property must be clean, safe and compliant, with white goods such as a cooker and fridge freezer." },
-    { q: 'What if there is damage?', k: ['damage', 'damaged', 'broken', 'repair', 'protect'], a: 'Malicious damage by occupiers is covered, in line with the lease and inventory. Fair wear and tear, existing defects, structural items and landlord responsibilities are not covered.' },
-    { q: 'How long are leases?', k: ['lease', 'long', 'years', 'term', 'length', 'empty'], a: "Leases run from 1 to 5 years, and you're paid even while the property is empty." },
-    { q: 'Are pets allowed?', k: ['pet', 'pets', 'dog', 'cat', 'animal'], a: 'Pets are not permitted as standard.' },
-    { q: 'Can tenants decorate?', k: ['decorate', 'paint', 'decorating', 'alter'], a: "Tenants can't decorate or alter the property without written permission." }
-  ];
-  const body = document.body, launch = document.getElementById('launch'), panel = document.getElementById('panel'), log = document.getElementById('log'), sugg = document.getElementById('sugg'), q = document.getElementById('q');
-  const open = v => { body.classList.toggle('chat-open', v); launch.setAttribute('aria-expanded', v); panel.setAttribute('aria-hidden', !v); if (v) setTimeout(() => q.focus(), 350); else launch.focus(); };
-  launch.addEventListener('click', () => open(true));
-  document.getElementById('close').addEventListener('click', () => open(false));
-  document.getElementById('scrim').addEventListener('click', () => open(false));
-  document.addEventListener('keydown', e => { if (e.key === 'Escape' && body.classList.contains('chat-open')) open(false); });
-  const say = (who, text) => { const m = document.createElement('div'); m.className = 'msg ' + who; m.textContent = text; log.appendChild(m); log.scrollTop = log.scrollHeight; };
-  const answer = text => { const w = text.toLowerCase(); const best = FAQ.map(f => ({ f, s: f.k.filter(k => w.includes(k)).length })).sort((a, b) => b.s - a.s)[0]; return best.s ? best.f.a : "I can't answer that one yet. The team can help on 020 8988 1091 or info@theori.co.uk."; };
-  const showSugg = () => { sugg.innerHTML = FAQ.slice(0, 4).map((f, i) => `<button type="button" data-i="${i}">${f.q}</button>`).join(''); };
-  const ask = text => {
-    text = text.trim(); if (!text) return;
-    say('me', text); sugg.innerHTML = '';
-    const t = document.createElement('div'); t.className = 'msg bot typing'; t.innerHTML = '<i></i><i></i><i></i>'; log.appendChild(t); log.scrollTop = log.scrollHeight;
-    setTimeout(() => { t.remove(); say('bot', answer(text)); showSugg(); }, 700);
-  };
-  say('bot', "Hi, I'm Theori's assistant. Ask me anything about guaranteed rent, fees, damage or what your property needs.");
-  showSugg();
-  sugg.addEventListener('click', e => { const b = e.target.closest('button'); if (b) ask(FAQ[b.dataset.i].q); });
-  document.getElementById('askf').addEventListener('submit', e => { e.preventDefault(); ask(q.value); q.value = ''; });
-}
-</script>
+<script src="assets/site.js"></script>
 </body>
 </html>
